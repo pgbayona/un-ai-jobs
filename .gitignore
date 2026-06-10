@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# SQLite WAL journal files (temporary, not needed in git)
+data/jobs.db-shm
+data/jobs.db-wal
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
